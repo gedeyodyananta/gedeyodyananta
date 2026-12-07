@@ -46,6 +46,17 @@ Built as a midterm exam project for the Framework-Based Web Programming course.
 
 **Stack:** PHP, Laravel 13, Tailwind CSS v4, SQLite, Vite
 
+<table>
+  <tr>
+    <td width="50%"><img src="assets/projects/linkvault/explore.jpg" alt="LinkVault Community Explore page" width="100%"></td>
+    <td width="50%"><img src="assets/projects/linkvault/dashboard.jpg" alt="LinkVault My Bookmarks dashboard" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/projects/linkvault/add-bookmark.jpg" alt="LinkVault Add Bookmark form" width="100%"></td>
+    <td width="50%"><img src="assets/projects/linkvault/profile.jpg" alt="LinkVault User Profile page" width="100%"></td>
+  </tr>
+</table>
+
 ---
 
 ### [Gede Yodyananta](https://github.com/gedeyodyananta/portofolio-ukmcc2026) — Personal Portfolio
