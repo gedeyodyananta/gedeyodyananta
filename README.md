@@ -5,7 +5,7 @@
 
 ---
 
-Software Engineering student at **Politeknik Negeri Bali**. I build full-stack web applications and am working toward a career in AI Engineering.
+Software Engineering student at **Politeknik Negeri Bali**. I build full-stack web applications and am working toward a career in AI.
 
 ---
 
