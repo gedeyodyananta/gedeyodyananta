@@ -48,7 +48,7 @@ Built as a midterm exam project for the Framework-Based Web Programming course.
 
 ---
 
-### [Nanta](https://github.com/gedeyodyananta/portofolio-ukmcc2026) — Personal Portfolio
+### [Gede Yodyananta](https://github.com/gedeyodyananta/portofolio-ukmcc2026) — Personal Portfolio
 
 [gedeyodyananta.vercel.app](https://gedeyodyananta.vercel.app)
 
