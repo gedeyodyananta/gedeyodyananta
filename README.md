@@ -48,6 +48,16 @@ Built as a midterm exam project for the Framework-Based Web Programming course.
 
 ---
 
+### [Nanta — Personal Portfolio](https://github.com/gedeyodyananta/portofolio-ukmcc2026)
+
+[gedeyodyananta.vercel.app](https://gedeyodyananta.vercel.app)
+
+Static responsive portfolio site presenting my profile, education, tech stack, and projects. Includes a dark/light theme toggle, scroll-spy navigation, entrance animations, and a Formspree-backed contact form. Built as a graduation requirement for the UKM Computer Club Web Development Division.
+
+**Stack:** HTML, Tailwind CSS v4, JavaScript, Vercel
+
+---
+
 ## Skills
 
 PHP, JavaScript, HTML, CSS, SQL — Laravel, Tailwind CSS, Vite, Eloquent ORM, PHPUnit, Vitest, Git
