@@ -1,6 +1,6 @@
-<picture>
+﻿<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gedeyodyananta/gedeyodyananta/main/banner-dark.svg">
-  <img src="https://raw.githubusercontent.com/gedeyodyananta/gedeyodyananta/main/banner.svg" alt="Gede Yodyananta — Software Engineering Student, Aspiring AI Engineer" width="100%">
+  <img src="https://raw.githubusercontent.com/gedeyodyananta/gedeyodyananta/main/banner.svg" alt="Gede Yodyananta — Software Engineering Student, Aspiring AI" width="100%">
 </picture>
 
 ---
